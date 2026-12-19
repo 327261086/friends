@@ -1,0 +1,30 @@
+{
+  "version": "v2",
+  "content": [
+    {
+      "title": "清风如水の小破站",
+      "url": "https://orgv.de",
+      "icon": "https://avatars.githubusercontent.com/u/60351732?v=4",
+      "snapshot": "",
+      "description": "不要轻言放弃，否则就对不起自己！",
+      "feed": "",
+      "issue_number": 5,
+      "labels": [
+        {
+          "name": "失联",
+          "color": "ededed",
+          "hue": 0,
+          "saturation": 0,
+          "lightness": 93
+        },
+        {
+          "name": "status:402",
+          "color": "ededed",
+          "hue": 0,
+          "saturation": 0,
+          "lightness": 93
+        }
+      ]
+    }
+  ]
+}
